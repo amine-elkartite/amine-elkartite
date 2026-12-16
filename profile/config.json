@@ -1,0 +1,12 @@
+{
+  "username": "amine-elkartite", "name": "AMINE", "fullName": "Amine ELKARTITE", "role": "Full Stack Developer | Founder of SECUTRICK", "location": "Morocco",
+  "about": ["Building secure, scalable digital products", "Working on enterprise web applications", "Exploring cybersecurity and automation", "Started my development journey"],
+  "stack": ["React", "Angular", "Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express", "Spring Boot", "PHP", "PostgreSQL", "MySQL", "TiDB", "Turso", "Docker", "GitHub Actions", "Vercel"],
+  "projects": [
+    {"name":"portfolio","description":"Personal developer portfolio","tags":["Web","Portfolio"]},
+    {"name":"NOVA","description":"Explore the NOVA project repository","tags":["Project","Source"]},
+    {"name":"FileForge","description":"Explore the FileForge project repository","tags":["Project","Source"]},
+    {"name":"QueueSense","description":"Explore the QueueSense project repository","tags":["Project","Source"]}
+  ],
+  "links": [{"name":"GitHub","url":"https://github.com/amine-elkartite"},{"name":"Portfolio","url":"https://amine-elkartite.vercel.app"},{"name":"SECUTRICK","url":"https://secutrick.net"},{"name":"Repositories","url":"https://github.com/amine-elkartite?tab=repositories"}]
+}
